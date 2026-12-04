@@ -40,5 +40,9 @@ export const KATALOG: Lekce[] = [
   { id: 'vlastiveda-casova-osa', nazev: 'Časová osa dějin', popis: 'Seřaď 5 epoch', predmet: 'vlastiveda', meta: 'Seřazení 5 epoch, asi 2 minuty' },
   { id: 'vlastiveda-epochy', nazev: 'Předměty a epochy', popis: 'Kam patří pěstní klín?', predmet: 'vlastiveda', meta: '7 předmětů, asi 5 minut' },
   { id: 'prirodoveda-stavba-houby', nazev: 'Stavba houby', popis: 'Klobouk, třeň, výtrusy a podhoubí', predmet: 'prirodoveda', meta: 'Průzkum houby a 8 úkolů, asi 6 minut' },
+  { id: 'prirodoveda-casti-rostliny', nazev: 'Části rostliny', popis: 'Kořen, stonek, list, květ a plod', predmet: 'prirodoveda', meta: '6 kartiček a 8 úkolů, asi 5 minut' },
+  { id: 'prirodoveda-byliny-dreviny', nazev: 'Byliny, keře a stromy', popis: 'A plody dužnaté a suché', predmet: 'prirodoveda', meta: '6 kartiček a 9 úkolů, asi 5 minut' },
+  { id: 'prirodoveda-zivocichove', nazev: 'Bezobratlí a obratlovci', popis: 'Hmyz, ryby, obojživelníci, plazi, ptáci, savci', predmet: 'prirodoveda', meta: '8 kartiček a 9 úkolů, asi 6 minut' },
+  { id: 'prirodoveda-potravni-vztahy', nazev: 'Kdo co jí', popis: 'Býložravci, masožravci a všežravci', predmet: 'prirodoveda', meta: '5 kartiček a 8 úkolů, asi 4 minuty' },
   { id: 'informatika-hardware', nazev: 'Co je na obrázku?', popis: 'Části počítače', predmet: 'informatika', meta: '8 zařízení, asi 5 minut' },
 ]
